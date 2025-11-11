@@ -1,0 +1,237 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Landing Page</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: #f7f8fa;
+      color: #333;
+    }
+
+    header {
+      background-color: #4a90e2;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 10px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      text-decoration: underline;
+      color: #d9f0ff;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(to right, #4a90e2, #50b3a2);
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 20px;
+    }
+
+    .hero a button {
+      background-color: white;
+      color: #4a90e2;
+      border: none;
+      padding: 10px 25px;
+      font-size: 1rem;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .hero a button:hover {
+      background-color: #e6e6e6;
+    }
+
+    /* About Section */
+    .about {
+      padding: 60px 20px;
+      text-align: center;
+      background-color: #fff;
+    }
+
+    .about h2 {
+      color: #4a90e2;
+      margin-bottom: 15px;
+    }
+
+    .about p {
+      max-width: 700px;
+      margin: 0 auto;
+      line-height: 1.6;
+    }
+
+    /* Services Section */
+    .services {
+      padding: 60px 20px;
+      background-color: #f0f5ff;
+      text-align: center;
+    }
+
+    .services h2 {
+      color: #4a90e2;
+      margin-bottom: 30px;
+    }
+
+    .service-box {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 25px;
+    }
+
+    .service {
+      background: white;
+      width: 260px;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .service:hover {
+      transform: translateY(-10px);
+    }
+
+    .service h3 {
+      color: #4a90e2;
+      margin-bottom: 10px;
+    }
+
+    /* Contact Section */
+    .contact {
+      padding: 60px 20px;
+      text-align: center;
+      background-color: #fff;
+    }
+
+    .contact h2 {
+      color: #4a90e2;
+      margin-bottom: 15px;
+    }
+
+    .contact p {
+      margin-bottom: 10px;
+    }
+
+    .contact a {
+      color: #50b3a2;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .contact a:hover {
+      text-decoration: underline;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #4a90e2;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Header Section -->
+  <header>
+    <h1>My Landing Page</h1>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <h1>Welcome to Our Website</h1>
+    <p>We design beautiful and responsive web pages for your business.</p>
+    <!-- "Get Started" button now scrolls to Contact -->
+    <a href="#contact"><button>Get Started</button></a>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <h2>About Us</h2>
+    <p>We are passionate web developers who focus on creating stunning and user-friendly websites. 
+      Our goal is to deliver digital solutions that help your business grow online with creativity and innovation.</p>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="services">
+    <h2>Our Services</h2>
+    <div class="service-box">
+      <div class="service">
+        <h3>Web Design</h3>
+        <p>Modern and mobile-friendly website designs for all types of businesses.</p>
+      </div>
+      <div class="service">
+        <h3>Development</h3>
+        <p>Fully functional websites using HTML, CSS, and JavaScript.</p>
+      </div>
+      <div class="service">
+        <h3>SEO Optimization</h3>
+        <p>Improve your site visibility and get more visitors through search engines.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>Email: <a href="mailto:siddagallapravallika@gmail.com">info@mywebsite.com</a></p>
+    <p>Phone: <a href="tel:+91 98765 43210">+91 98765 43210</a></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 My Landing Page. All rights reserved.</p>
+  </footer>
+</body>
+</html>
